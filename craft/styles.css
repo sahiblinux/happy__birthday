@@ -215,6 +215,15 @@ html.ungated .gate {
   background: #0c0b0a;
 }
 
+/* The film is already cut to the vertical clips. On a tall screen letting it
+   fill the frame shows her edge to edge; on a wide screen keep the whole
+   frame and let the gate's black sit either side. */
+@media (max-aspect-ratio: 1/1) {
+  .film__video {
+    object-fit: cover;
+  }
+}
+
 .film__sound {
   position: absolute;
   z-index: 2;
