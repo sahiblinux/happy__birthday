@@ -1,9 +1,9 @@
 // ---- when it opens -------------------------------------------------
 
-// TEST timer: ten seconds after every load, so the countdown and the handover
-// can be watched again and again. For the real thing, swap this line for:
+// TEST timer: 1 December 2026, 12:00 am IST (= 30 November 2026, 18:30 UTC).
+// For the real thing, swap this line for:
 // const UNLOCK_AT = Date.UTC(2026, 11, 2, 18, 30, 0); // 3 December 2026, 12:00 am IST
-const UNLOCK_AT = Date.now() + 10000; // TEST: ten seconds after every load
+const UNLOCK_AT = Date.UTC(2026, 10, 30, 18, 30, 0); // TEST: 1 December 2026, 12:00 am IST
 
 // Add ?open to the address to skip the wait and watch the reveal — but only
 // on this machine. On her link it is ignored and the countdown stays put.
