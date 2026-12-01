@@ -1,9 +1,10 @@
 // ---- when it opens -------------------------------------------------
 
-// TEST timer: 1 December 2026, 12:00 am IST (= 30 November 2026, 18:30 UTC).
-// For the real thing, swap this line for:
-// const UNLOCK_AT = Date.UTC(2026, 11, 2, 18, 30, 0); // 3 December 2026, 12:00 am IST
-const UNLOCK_AT = Date.UTC(2026, 10, 30, 18, 30, 0); // TEST: 1 December 2026, 12:00 am IST
+// 3 December 2026, 12:00 am IST (= 2 December 2026, 18:30 UTC), hard-coded in
+// UTC so it lands at midnight in India no matter which timezone she opens it in.
+// To rehearse the countdown → film handover early, swap in the test line below.
+const UNLOCK_AT = Date.UTC(2026, 11, 2, 18, 30, 0); // 3 December 2026, 12:00 am IST
+// const UNLOCK_AT = Date.UTC(2026, 10, 30, 18, 30, 0); // TEST: 1 December 2026, 12:00 am IST
 
 // Add ?open to the address to skip the wait and watch the reveal — but only
 // on this machine. On her link it is ignored and the countdown stays put.
